@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080">
+  <defs>
+    <pattern id="damask" width="260" height="260" patternUnits="userSpaceOnUse">
+      <g stroke="#26262b" fill="none" stroke-width="2">
+        <path d="M130,50 C160,86 160,130 130,166 C100,130 100,86 130,50 Z"/>
+        <circle cx="130" cy="34" r="8"/>
+        <path d="M130,166 C112,196 78,196 68,176 C60,160 76,148 88,156"/>
+        <path d="M130,166 C148,196 182,196 192,176 C200,160 184,148 172,156"/>
+        <path d="M0,0 C20,20 20,40 0,60"/>
+        <path d="M260,0 C240,20 240,40 260,60"/>
+        <path d="M0,260 C20,240 20,220 0,200"/>
+        <path d="M260,260 C240,240 240,220 260,200"/>
+        <circle cx="0" cy="130" r="5"/>
+        <circle cx="260" cy="130" r="5"/>
+        <circle cx="130" cy="0" r="5"/>
+        <circle cx="130" cy="260" r="5"/>
+      </g>
+    </pattern>
+    <radialGradient id="wg"><stop offset="0" stop-color="#f2f2f2" stop-opacity=".4"/><stop offset="1" stop-color="#f2f2f2" stop-opacity="0"/></radialGradient>
+    <radialGradient id="vg" cx=".5" cy=".5" r=".75"><stop offset=".5" stop-color="#000000" stop-opacity="0"/><stop offset="1" stop-color="#000000" stop-opacity=".75"/></radialGradient>
+    <filter id="n"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="3"/><feColorMatrix type="matrix" values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 0.05 0"/></filter>
+    <g id="corner">
+      <path d="M26,170 Q26,26 170,26" fill="none" stroke="#3c3c44" stroke-width="2.5"/>
+      <path d="M54,26 Q54,54 26,54" fill="none" stroke="#3c3c44" stroke-width="2"/>
+      <circle cx="70" cy="70" r="5" fill="#3c3c44"/>
+    </g>
+  </defs>
+
+  <rect width="1920" height="1080" fill="#0b0b0d"/>
+  <rect width="1920" height="1080" fill="url(#damask)" opacity=".9"/>
+  <rect width="1920" height="1080" filter="url(#n)" opacity=".5"/>
+
+  <g opacity=".06" fill="#ffffff">
+    <path d="M960,300 C1120,300 1220,420 1220,560 C1220,660 1160,740 1080,770 L1080,860 L840,860 L840,770 C760,740 700,660 700,560 C700,420 800,300 960,300 Z"/>
+    <ellipse cx="880" cy="560" rx="52" ry="62" fill="#0b0b0d"/>
+    <ellipse cx="1040" cy="560" rx="52" ry="62" fill="#0b0b0d"/>
+    <path d="M960,640 L930,700 L990,700 Z" fill="#0b0b0d"/>
+    <rect x="872" y="800" width="6" height="60" fill="#0b0b0d"/>
+    <rect x="912" y="800" width="6" height="60" fill="#0b0b0d"/>
+    <rect x="952" y="800" width="6" height="60" fill="#0b0b0d"/>
+    <rect x="992" y="800" width="6" height="60" fill="#0b0b0d"/>
+    <rect x="1032" y="800" width="6" height="60" fill="#0b0b0d"/>
+  </g>
+
+  <rect x="26" y="26" width="1868" height="1028" fill="none" stroke="#303036" stroke-width="3"/>
+  <rect x="46" y="46" width="1828" height="988" fill="none" stroke="#232328" stroke-width="1.5"/>
+  <use href="#corner"/>
+  <use href="#corner" transform="rotate(90 960 540)"/>
+  <use href="#corner" transform="rotate(180 960 540)"/>
+  <use href="#corner" transform="rotate(270 960 540)"/>
+
+  <g fill="none" stroke="#2e2e34" stroke-width="2.5">
+    <ellipse cx="340" cy="44" rx="10" ry="17"/>
+    <ellipse cx="340" cy="74" rx="17" ry="10"/>
+    <ellipse cx="340" cy="102" rx="10" ry="17"/>
+    <ellipse cx="340" cy="132" rx="17" ry="10"/>
+    <ellipse cx="340" cy="160" rx="10" ry="17"/>
+    <ellipse cx="340" cy="190" rx="17" ry="10"/>
+    <ellipse cx="340" cy="218" rx="10" ry="17"/>
+    <ellipse cx="1580" cy="44" rx="10" ry="17"/>
+    <ellipse cx="1580" cy="74" rx="17" ry="10"/>
+    <ellipse cx="1580" cy="102" rx="10" ry="17"/>
+    <ellipse cx="1580" cy="132" rx="17" ry="10"/>
+    <ellipse cx="1580" cy="160" rx="10" ry="17"/>
+    <ellipse cx="1580" cy="190" rx="17" ry="10"/>
+    <ellipse cx="1580" cy="218" rx="10" ry="17"/>
+  </g>
+
+  <path d="M700,150 Q715,135 730,148 Q745,135 760,150 Q748,152 742,162 Q730,156 718,162 Q712,152 700,150 Z" fill="#1a1a1e"/>
+  <path d="M1220,130 Q1233,117 1246,129 Q1259,117 1272,130 Q1261,132 1256,141 Q1246,136 1236,141 Q1231,132 1220,130 Z" fill="#1a1a1e"/>
+  <path d="M960,90 Q971,80 982,89 Q993,80 1004,90 Q995,92 991,99 Q982,95 973,99 Q969,92 960,90 Z" fill="#1a1a1e"/>
+
+  <g>
+    <circle cx="210" cy="860" r="46" fill="url(#wg)"/>
+    <path d="M210,838 C222,856 222,872 210,880 C198,872 198,856 210,838 Z" fill="#f2f2f2" opacity=".95"/>
+    <rect x="202" y="880" width="16" height="130" fill="#16161a" stroke="#26262b" stroke-width="2"/>
+    <circle cx="1710" cy="860" r="46" fill="url(#wg)"/>
+    <path d="M1710,838 C1722,856 1722,872 1710,880 C1698,872 1698,856 1710,838 Z" fill="#f2f2f2" opacity=".95"/>
+    <rect x="1702" y="880" width="16" height="130" fill="#16161a" stroke="#26262b" stroke-width="2"/>
+  </g>
+
+  <rect width="1920" height="1080" fill="url(#vg)"/>
+</svg>

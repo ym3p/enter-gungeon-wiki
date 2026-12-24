@@ -1,0 +1,38 @@
+﻿bullet-king | CUR=images/Bullet_King.webp | File:Bullet king.png | https://static.wikia.nocookie.net/enter-the-gungeon/images/c/c4/Bullet_king.png/revision/latest?cb=20190319085432
+gatling-gull | CUR=images/Gatling_Gull.webp | File:Gatling Gull .jpg | https://static.wikia.nocookie.net/enter-the-gungeon/images/2/26/Gatling_Gull_.jpg/revision/latest?cb=20190409161306
+trigger-twins | NO_RESULTS
+ammoconda | NO_RESULTS
+beholster | NO_RESULTS
+gorgun | NO_RESULTS
+treadnaught | NO_RESULTS
+cannonbalrog | NO_RESULTS
+mine-flayer | NO_RESULTS
+high-priest | NO_RESULTS
+kill-pillars | NO_RESULTS
+wallmonger | NO_RESULTS
+high-dragun | NO_RESULTS
+resourceful-rat | NO_RESULTS
+lich | NO_RESULTS
+blobulord | NO_RESULTS
+old-king | NO_RESULTS
+blockner | NO_RESULTS
+marine | NO_RESULTS
+pilot | NO_RESULTS
+hunter | NO_RESULTS
+convict | NO_RESULTS
+bullet | CUR=images/The_Bullet.webp | File:Bullet king.png | https://static.wikia.nocookie.net/enter-the-gungeon/images/c/c4/Bullet_king.png/revision/latest?cb=20190319085432
+robot | NO_RESULTS
+gunslinger | NO_RESULTS
+paradox | NO_RESULTS
+bello | NO_RESULTS
+synergrace | NO_RESULTS
+grey-mauser | NO_RESULTS
+cursula | NO_RESULTS
+flynt | NO_RESULTS
+goopton | NO_RESULTS
+assault-rifleman | NO_RESULTS
+dark-knight | NO_RESULTS
+dragun | NO_RESULTS
+gate-keeper | NO_RESULTS
+cultist | NO_RESULTS
+doug | NO_RESULTS

@@ -9,7 +9,6 @@ export const categories = [
   { id: "misc", label: "Прочее", labelEn: "Misc", icon: "▣", subtitle: "Сундуки, статуи и расходники", subtitleEn: "Chests, shrines and consumables", color: "teal", dropLabel: "Прочее", dropLabelEn: "Misc", allLabel: "Все записи", allLabelEn: "All entries" },
   { id: "weapons", label: "Оружие", labelEn: "Guns", icon: "⌁", subtitle: "Арсенал Ганжона", subtitleEn: "The Gungeon arsenal", color: "orange" },
   { id: "curses", label: "Проклятие", labelEn: "Curse", icon: "†", subtitle: "Дебаффы, Jammed и тёмные механики", subtitleEn: "Debuffs, Jammed and dark mechanics", color: "purple" },
-  { id: "mobs", label: "Мобы", labelEn: "Mobs", icon: "✸", subtitle: "Враги Ганжона", subtitleEn: "Foes of the Gungeon", color: "teal", dropLabel: "Мобы", dropLabelEn: "Mobs", allLabel: "Все мобы", allLabelEn: "All mobs" },
 ];
 
 export const categoryNames = Object.fromEntries(categories.map(c => [c.id, c.label]));

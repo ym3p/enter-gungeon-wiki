@@ -1,0 +1,110 @@
+﻿==Player Status Effects==
+{| class="wikitable sortable" style="text-align:center"
+|-
+! Appearance !! style=""|Effect !! Description
+|-
+| [[File:Status_Player_Burn.png|40px]] || Burn || Damages the player each time the burn meter fills up. The burn meter continually fills while the player is on fire, and can be drained by dodge rolling.<br>Prevented by [[Ring of Fire Resistance]], [[Hazmat Suit]],  {{Synergy|Buggin' Out|n}}, {{Synergy|Clearer Guon Stone|n}}, {{Synergy|Cryptic Cryptids|n}}, and {{Synergy|Hotter Than Heck|n}}.<br>Fire immunity does not prevent damage from fire [[traps]].
+|-
+| [[File:Status_Player_Poison.png|40px]] || Poison || Damages the player each time the poison meter fills up. The poison meter continually fills while the player is standing in poison goop, and drains while the player is out of poison.<br>Prevented by [[Monster Blood]], [[Bug Boots]], [[Clear Guon Stone]], [[Gas Mask]], and [[Hazmat Suit]].
+|-
+|[[File:True curse status.jpg|frameless]]
+|Curse
+|Gives the player 1 point of [[Curse]] each time the meter fills. The meter continually fills while in the range of [[Objects|Cursed Pots]], and drains while out of their range.<br>No items prevent this status effect.
+|-
+|[[File:StealthEffect.png|80px]]
+|Stealth
+|Prevents [[enemies]] from seeing the player, and let's the player steal from shops. Often cancelled upon the player dodge rolling, or firing a [[Guns|gun]].
+Can be given by certain [[items]] and Guns such as the [[Grey Mauser]], [[Smoke Bomb]], or [[Box]].
+|-
+|[[File:PetrifiedPilot.png|80px]]
+|Petrification
+|Prevents the player from firing their gun.
+Inflicted by one of the [[The Gorgun|Gorgun]]'s attacks, or the 'Gorgun's Gaze' modifier in [[Challenge Mode]].
+|-
+|[[File:Anger Status Effect.png|80px]]
+|Anger
+|Doubles the player's damage output, turning them red and giving them a particle cloud similar to that of The Jammed.
+Can be given by certain items such as the [[Enraging Photo]], or [[Table Tech Rage]].
+|}
+
+===Notes===
+* Since flight from [[Wax Wings]], [[Jetpack]], [[Balloon Gun]], [[Ring of Ethereal Form]], [[Cat Bullet King Throne]], and {{Synergy|Contrail|n}} prevents players from touching goop, it will also indirectly grant players immunity to Fire (besides from touching a [[Muzzle Wisp]]) and Poison effects.
+* Since the [[Sponge]] automatically clears goop near the player, it indirectly grants players immunity to Fire (besides touching a Muzzle Wisp or walking on the lava streams in the [[Forge]]) and Poison effects (except the acid streams in the [[Black Powder Mine]]).
+* The [[Siren]] provides immunity to Fire and Poison effects while held.
+
+===Trivia===
+*[[Dodge Roll (Move)|Dodge rolling]] extinguishing fire from the player is a reference to the common fire safety phrase "[[wikipedia:Stop, drop and roll|Stop, drop, and roll]]".
+
+==Enemy Status Effects==
+{| class="wikitable sortable" style="text-align:center"
+|-
+! Appearance !! style=""|Effect !! Description
+|-
+| [[File:Status_Enemy_Buffed.png|80px]] || Buffed || Afflicted enemies have significantly increased health and speed.<br>Only granted by [[Gunsinger]]s and [[Aged Gunsinger]]s.<br>[[:Category:Companions|Companions]] can be given this effect by the [[Really Special Lute]].
+|-
+| [[File:Status_Enemy_Burn.png|80px]]<br>[[File:Status Enemy Green Burn.png|84x84px]] || Burn || Afflicted enemies continuously take damage.<br>Enemies burned by green fire will permanently burn.<br>Green fire inflicted on bosses only lasts as long as normal fire.<br>Green fire is only inflicted with certain [[synergies]].<br>This fire can even hurt enemies that are normally immune to fire, such as the [[Skullet]].
+|-
+| [[File:Status_Enemy_Poison.png|80px]] || Poison || Afflicted enemies continuously take damage.
+|-
+| [[File:Status_Enemy_Charm.png|80px]] || Charm || Afflicted enemies attack other enemies instead of players.<br>If there are no other enemies the enemy will stop attacking.<br>Charmed enemies' bullets can still harm the player, even though they won't aim at the player.<br>Charmed [[Gunsinger]]s won't buff players.<br> Bullet Familiars summoned by the [[Lore Gunjurer]] will also attack enemies.<br>[[Bosses]] cannot be charmed, though enemies they summon can be charmed.
+|-
+| [[File:Status_Enemy_Encheesed.png|80px]] || Encheesed || Afflicted enemies have slowed movement.<br>If the status effect is applied multiple times, the enemy will eventually cheese solid, completely halting all of its actions.<br>Enemies killed while fully cheesed will spawn a large pool of cheese.<br>[[Bosses]] cannot be cheesed, but will be slowed when not attacking.<br>Only inflicted by [[Elimentaler]], [[Resourceful Sack]], [[Chamber Gun]] in its [[Resourceful Rat's Lair]] mode, and cheese pools.
+|-
+| [[File:Status_Enemy_Fear.png|80px]] || Fear || Afflicted enemies run away from the player.<br>Only inflicted by [[Stone Dome]] and the [[JK-47]].
+|-
+| [[File:Status_Enemy_Jammed.png|80px]] || Jammed || Afflicted enemies have significantly increased health and movement speed, and deal a full heart of damage.<br>See [[curse]] for more details.<br>Jammed enemies hit by [[Heck Blaster]], [[Ser Junkan]]'s gold junk machine gun bullets, or [[Kruller Glaive]] with {{Synergy|blade|n}} will be un-Jammed.
+|-
+| [[File:Status_Enemy_Slow.png|80px]] || Slow || Afflicted enemies have slowed movement.<br>Only inflicted by [[Triple Crossbow]], [[Chaos Bullets]], and the {{Synergy|I need scissors! 61!|n}}, {{Synergy|Tears of Blood|n}}, and {{Synergy|Chance On Hit|-}} synergies.
+|-
+| [[File:Status_Enemy_Freeze.png|80px]] || Freeze || Afflicted enemies have slowed movement.<br>If the status effect is applied multiple times, the enemy will eventually freeze solid, completely halting all of its actions.<br> Slowed enemies regain their regular speed gradually.<br> Being completely frozen ends suddenly with a "plink" sound effect and the enemy taking damage equal to 1/3 of their base HP.<br>Players can roll into frozen enemies or continue shooting them to shatter them.<br>[[Bosses]] will be slowed, but cannot be frozen. <br> Bosses will gradually build up resistance to the slow effect until the slow becomes hardly noticeable.
+|-
+| [[File:Status_Enemy_Stun.png|80px]] || Stun || Afflicted enemies cannot move or attack.<br>[[Bosses]] cannot be stunned. 
+|-
+| [[File:Status_Enemy_Weakened.png|80px]] || Weakened || Afflicted enemies have significantly decreased health.<br>Only inflicted by {{Synergy|The Red Hood|n}} synergy.
+|-
+|}
+
+===Notes===
+* Enemies can be frozen and burn at the same time.
+* Enemies that are shattered while frozen will often skip their usual 'on-death' effect, such as exploding, dropping pools of goop or spawning more enemies.
+* Rats will not appear to be visually tinted when poisoned other than emanating green bubbles.
+
+== Cosmetic Only Status Effects ==
+These are status effects that can be applied to [[enemies]], but have no purpose outside of cosmetic changes.
+
+{| class="wikitable sortable" style="text-align:center"
+!Appearance
+!Effect
+!Description
+|-
+|[[File:Tangledeffect.png|80px]]
+|Tangled
+|Turns the affected enemies rectangular. Does not affect enemies that are also Jammed.
+Inflicted only by the [[Tangler]].
+|-
+|[[File:Encircledeffect.png|80px]]
+|Encircled
+|Applies the rectangle effect as with the Tangled status effect, and crops the resulting rectangular enemy into a circle.
+Inflicted only by the Tangler with the {{Synergy|Full Circle|-}} synergy.
+|-
+|[[File:Glittery Bullet Kin.png|80px]]
+|Glittered
+|Covers the enemy with sparkly glitter.
+
+Killing a boss after covering it in glitter earns the player the Day Ruiner [[Achievements|Achievement]].
+
+Has a chance to be inflicted by the package launched at the end of the [[Mailbox]]'s clip.
+|-
+|[[File:Bloody Bullet Kin.png|80px]]
+|Bloody
+|Turns the enemy red, greatly similar in appearance to the Jammed.
+Inflicted by the [[Mutation]].
+|}
+
+=== Notes ===
+
+* The Tangled status effect began as a glitch with the game's sprites which was eventually incorporated into a feature.<ref>[https://twitter.com/dodgerollgames/status/635174242229878790?lang=en Tweet by Dodge Roll Games] ''"Something is very wrong here... But if the Gungeon doesn't work out for him, at least he has a future in Tetris."''</ref>
+
+== References ==
+<references />
+[[Category:Status Effects]]
