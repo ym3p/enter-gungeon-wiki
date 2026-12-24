@@ -682,7 +682,8 @@ function DetailPage({ entry, favorites, onFavorite, go, lang, onMention }) {
   const loreData = (entry.category === "bosses" ? BOSS_LORE[entry.id] : null) || NPC_LORE[entry.id];
   const isChest = entry.category === "misc" && !entry.group;
   const isStatue = entry.category === "misc" && entry.group === "statue";
-  const detailBg = isChest ? "images/chests_bg_hd.png" : isStatue ? "images/statues_bg.jpg" : CAT_FULL_BG[entry.category];
+  const isConsumable = entry.category === "misc" && entry.group === "consumable";
+  const detailBg = isChest ? "images/chests_bg_hd.png" : isStatue ? "images/statues_bg.jpg" : isConsumable ? "images/consumables_bg.png" : CAT_FULL_BG[entry.category];
 
   const rows = [
     [lang === "en" ? "Type" : "Тип", tr(entry.type, TYPE_EN, lang)],
