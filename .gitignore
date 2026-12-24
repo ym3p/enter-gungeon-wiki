@@ -2,3 +2,12 @@ node_modules
 dist
 .DS_Store
 .env
+.vs/
+scripts/
+tools/
+art_src/
+probe_*
+*.txt
+contact_sheet.html
+AGENTS.md
+300px-*.png

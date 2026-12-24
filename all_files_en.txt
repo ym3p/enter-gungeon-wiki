@@ -1,7 +1,0 @@
-﻿Bullet_king.png | https://static.wikia.nocookie.net/enter-the-gungeon/images/c/c4/Bullet_king.png/revision/latest?cb=20190319085432
-EtGArt.jpg | https://static.wikia.nocookie.net/enter-the-gungeon/images/2/24/EtGArt.jpg/revision/latest?cb=20180715030751
-Gatling_Gull_.jpg | https://static.wikia.nocookie.net/enter-the-gungeon/images/2/26/Gatling_Gull_.jpg/revision/latest?cb=20190409161306
-KeyArt.jpg | https://static.wikia.nocookie.net/enter-the-gungeon/images/a/a2/KeyArt.jpg/revision/latest?cb=20180715030721
-RedShotgunKin.png | https://static.wikia.nocookie.net/enter-the-gungeon/images/6/61/RedShotgunKin.png/revision/latest?cb=20190527162656
-Redshotkin.png | https://static.wikia.nocookie.net/enter-the-gungeon/images/b/b4/Redshotkin.png/revision/latest?cb=20190527162538
-TitleArt.jpg | https://static.wikia.nocookie.net/enter-the-gungeon/images/1/1a/TitleArt.jpg/revision/latest?cb=20180715030827
