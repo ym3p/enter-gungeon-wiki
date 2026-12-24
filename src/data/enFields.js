@@ -248,8 +248,7 @@ export const TACTICS_EN = {
   "blobulord": ["Watch for the blobs splitting.", "Use the space.", "Fire/electric weapons are often effective.", "Blank when the blobs fill the arena."],
   "old-king": ["Learn how to open the Abbey.", "Control the space.", "Watch for the empowered attacks."],
   "blockner": ["Watch for the block attacks.", "Use cover.", "The fight is short but dense."],
-  "assault-rifleman": ["Interrupt his dashes with a roll.", "Blank saves you under heavy fire."],
-  "dark-knight": ["Wait for the window after his combo.", "Attack from behind when he blocks."],
+
   "dragun": ["Stay behind his head.", "Dodge at the moment of the dive."],
   "gate-keeper": ["Don't be greedy after his attacks.", "Use cover."],
   "brown-chest": ["Don't shoot the chest — it will break.", "If the fuse is lit, put out the liquid (except oil) or open it quickly."]
@@ -274,8 +273,7 @@ export const REWARDS_EN = {
   "blobulord": ["Weapon/item", "Hegemony Credits"],
   "old-king": ["Weapon/item", "Hegemony Credits"],
   "blockner": ["Quest rewards"],
-  "assault-rifleman": ["Weapon", "Hegemony Credits"],
-  "dark-knight": ["Item", "Passage onward"],
+
   "dragun": ["Weapon", "Chest"],
   "gate-keeper": ["Key", "Item"],
   "brown-chest": ["Weapon or item of quality D", "Junk or nothing when destroyed"],
