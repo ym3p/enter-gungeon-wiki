@@ -415,7 +415,7 @@ function HomePage({ go, favorites, lang }) {
         <div className="hero-art" aria-label="Art">
           <div className="art-orbit orbit-one" /><div className="art-orbit orbit-two" />
           <div className="art-crosshair">+</div>
-          <img className="art-skull" src="images/gothic_skull.svg" alt={lang === "en" ? "Gothic skull emblem" : "Готический череп"} />
+          <img className="art-skull" src="images/gothic_skull_pixel.svg" alt={lang === "en" ? "Gothic skull emblem" : "Готический череп"} />
           <div className="art-gun">▰━━━━➤</div>
           <div className="art-label label-top">GUNGEON / 001</div>
           <div className="art-label label-bottom">ENTER AT YOUR OWN RISK</div>
